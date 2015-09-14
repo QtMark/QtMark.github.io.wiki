@@ -10,6 +10,7 @@ With just a few tweaks, the theme now seems to work great on the latest Firefox,
 * expand text on main page and acknowledgements page, can always use more
 
 ### to maybe do:
+* set two backgrounds for the items on the home and acknowledgements pages, alternating down the page
 * find a way to disable the suppressed links "feature" of the theme - This appears to be almost impossible without editing the theme. The creators of the theme were rather thorough. One of their javascript functions actually removes the href attribute from the <a> tag. They then run that function from $(document).ready() at the bottom of the same script file. Since the target is no longer defined, there really isn't much I can do, short of modifying the theme.
 * find a way to move the popup on the members page, the way I found moves both the small box and the full box down, not really what I wanted.
 * rss feed of google groups in page
